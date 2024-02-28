@@ -37,10 +37,11 @@ end
 ```
 
 ## Required
-A font file `main_font.ttf` is required in the same directory as the engine executable.
-
+A font file `main_font.ttf` is required in the same directory as the engine executable, even if you are not rendering text.
+One image file `player.png` is required.
 ## Optional
 A file `logo.png` is optional, and will be rendered before the `pre_init.lua` file is called and cleared after it has finished.
 
 ## Result
-![image](https://github.com/lindorffs/voidgen-cpp/assets/37172070/091d5c08-a878-4ae3-8b8a-645c0520a1e3)
+![image](https://github.com/lindorffs/voidgen-cpp/assets/37172070/0c44d02e-f823-466a-b0f8-afe2ce67b29b)
+
