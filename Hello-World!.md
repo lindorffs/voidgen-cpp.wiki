@@ -46,3 +46,9 @@ function main_update()
 
 end
 ```
+
+The `main_update` function is called on every update tick. In this case, it does nothing.
+
+The `main_render` function is called on every render tick. The `render_text` function renders a white string of text at the center of the screen.
+
+The `main_load` and `main_unload` functions are used when the state machine is set to the `main` state, or set to a different state. In this case, they are empty.
