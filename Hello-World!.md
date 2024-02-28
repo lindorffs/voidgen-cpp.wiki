@@ -6,14 +6,14 @@ VoidGEN initializes the engine with a file `pre_init.lua.`
 
 This file should be used to register states and set global functions and variables. This file only ever executes once.
 
-`
+```
 print("LUA Initialization Begin")
 register_state("hello_world.lua", "main")
 
 screen_width, screen_height = get_screen_dimensions()
 
 set_state("main")
-`
+```
 
 The `register_state` function loads .lua files for your game logic states. `hello_world.lua` is the Lua file that describes the state `main.`
 
