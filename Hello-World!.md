@@ -26,3 +26,23 @@ The `set_state` function sets the internal state machine to the `main` state def
 The state machine uses a state name, in this case `main` to call four functions defined in Lua.
 
 These functions are `name_load,` `name_unload,` `name_update,` and `name_render.`
+
+This file is loaded when `register_state("hello_world.lua", "main")` is called, and should contain the following:
+
+```
+function main_load()
+	print("Hello World Load!")
+end
+
+function main_unload()
+	print("Hello World Unload!")
+end
+
+function main_render()
+	render_text("Hello World!", screen_width/2,screen_height/2, 255, 255, 255)
+end
+
+function main_update()
+
+end
+```
