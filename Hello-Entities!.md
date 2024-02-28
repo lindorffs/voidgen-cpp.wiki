@@ -1,6 +1,8 @@
-# VoidGEN Hello World
+# VoidGEN Hello Entities!
 
 ## pre_init.lua
+
+`register_texture("player", "./player.png")` and `register_texture("other_texture", "./player.png")` are used to register the textures for the player.
 
 ```
 print("LUA Initialization Begin")
@@ -14,6 +16,12 @@ set_state("main")
 ```
 
 ## hello_world.lua
+
+The `register_entity("other_texture", "other_entity", 100, 100)` call creates a new entity in the world. The first argument is the entity's texture id, followed by the entity id and the x position and y position in the world.
+
+`set_entity_direct_movement("player", true)` forces the player movements keys to apply direct movement instead of velocity-based movement.
+
+`destroy_entity("other_entity")` ensures the entity created in the load function does not exist if this state is unloaded.
 
 ```
 function main_load()
@@ -35,6 +43,11 @@ function main_update()
 end
 
 ```
+
+The `render_entities()` call renders all existing entities EXCEPT for the player.
+The `render_player()` call renders the player.
+
+The `update_player()` call updates the player, handling movement input.
 
 ## Required
 A font file `main_font.ttf` is required in the same directory as the engine executable, even if you are not rendering text.
