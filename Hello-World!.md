@@ -52,3 +52,9 @@ The `main_update` function is called on every update tick. In this case, it does
 The `main_render` function is called on every render tick. The `render_text` function renders a white string of text at the center of the screen.
 
 The `main_load` and `main_unload` functions are used when the state machine is set to the `main` state, or set to a different state. In this case, they are empty.
+
+## Required
+A font file `main_font.ttf` is required in the same directory as the engine executable.
+
+## Optional
+A file `logo.png` is optional, and will be rendered before the `pre_init.lua` file is called and cleared after it has finished.
