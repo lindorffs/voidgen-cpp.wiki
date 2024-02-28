@@ -58,3 +58,6 @@ A font file `main_font.ttf` is required in the same directory as the engine exec
 
 ## Optional
 A file `logo.png` is optional, and will be rendered before the `pre_init.lua` file is called and cleared after it has finished.
+
+## Result
+![image](https://github.com/lindorffs/voidgen-cpp/assets/37172070/091d5c08-a878-4ae3-8b8a-645c0520a1e3)
