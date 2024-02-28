@@ -8,14 +8,14 @@
 print("LUA Initialization Begin")
 register_texture("player", "./player.png")
 register_texture("other_texture", "./player.png")
-register_state("hello_world.lua", "main")
+register_state("hello_entity.lua", "main")
 
 screen_width, screen_height = get_screen_dimensions()
 
 set_state("main")
 ```
 
-## hello_world.lua
+## hello_entity.lua
 
 The `register_entity("other_texture", "other_entity", 100, 100)` call creates a new entity in the world. The first argument is the entity's texture id, followed by the entity id and the x position and y position in the world.
 
