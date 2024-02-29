@@ -20,12 +20,15 @@ Creates a sub texture from the texture with `texture_id.` The sub_texture_id act
 Renders the string `text` centered at `x, y` with the color of `r, g, b.`
 
 **`render_direct(texture_id, x, y, w, h, rotation)`**
+
 Renders the texture with `texture_id` with dimensions `w, y` centered at `x, y` and rotated `rotation` degrees.
 
 **`render_player()`**
+
 Renders the player using the engine's built-in render function. The player will be rendered at the center of the screen, with rotation if direct movement is set, and without rotation if it is not.
 
-**`render_entities`**
+**`render_entities()`**
+
 Renders all existing entities using the engine's built-in render function. The entities will be rendered relative to the player's world `x, y`, and the player's position at the center of the screen. If direct movement is set on the entities, they will render with rotation. If it is not, it will render without rotation.
 
 
