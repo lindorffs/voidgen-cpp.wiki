@@ -2,6 +2,7 @@
 **`get_screen_dimensions()`**
 
 Returns `(screen_width, screen_height)`
+
 **`set_screen_dimensions(w, h)`**
 
 Sets the current windows dimensions to `w, h`
