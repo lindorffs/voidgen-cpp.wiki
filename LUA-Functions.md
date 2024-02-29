@@ -5,7 +5,7 @@ Returns `(screen_width, screen_height)`
 **`set_screen_dimensions(w, h)`**
 
 Sets the current windows dimensions to `w, h`
-# Rendering
+# Textures
 **`register_texture(texture_id, file_path)`**
 
 Creates a texture with `id=texture_id` from the image at `file_path`
@@ -14,9 +14,12 @@ Creates a texture with `id=texture_id` from the image at `file_path`
 
 Creates a sub texture from the texture with `texture_id.` The sub_texture_id acts as a standard texture_id and renders from the texture with the origin texture id.
 
+# Rendering
+**`render_text(text, x, y, r, g, b)`**
+
+Renders the string `text` centered at `x, y` with the color of `r, g, b.`
 
 
-		lua_register(this->lua_instance, "register_sub_texture", lua_register_sub_texture);
 		lua_register(this->lua_instance, "render_text", lua_render_text);
 		lua_register(this->lua_instance, "render_player", lua_player_render);
 		lua_register(this->lua_instance, "render_direct", lua_render_direct);
