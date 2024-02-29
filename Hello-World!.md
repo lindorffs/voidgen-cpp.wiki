@@ -40,7 +40,7 @@ function main_unload()
 end
 
 function main_render()
-	render_text("main_font", "Hello World!", screen_width/2,screen_height/2, 255, 255, 255)
+	render_text("main_font", "Hello World!", screen_width/2,screen_height/2, 255, 255, 255, true)
 end
 
 function main_update()
