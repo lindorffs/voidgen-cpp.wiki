@@ -1,12 +1,12 @@
 # Display
-###  `get_screen_dimensions()`
+**`get_screen_dimensions()`**
 Returns `(screen_width, screen_height)`
-###  `set_screen_dimensions(w, h)`
+**`set_screen_dimensions(w, h)`**
 Sets the current windows dimensions to `w, h`
 # Rendering
-###  `register_texture(texture_id, file_path)`
+**`register_texture(texture_id, file_path)`**
 Creates a texture with `id=texture_id` from the image at `file_path`
-###  `register_sub_texture(sub_texture_id, origin_texture_id, w, h, x, y)`
+**`register_sub_texture(sub_texture_id, origin_texture_id, w, h, x, y)`**
 Creates a sub texture from the texture with `texture_id.` The sub_texture_id acts as a standard texture_id and renders from the texture with the origin texture id.
 
 
