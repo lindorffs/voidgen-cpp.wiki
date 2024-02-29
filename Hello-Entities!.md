@@ -19,6 +19,8 @@ set_state("main")
 
 The `register_entity("other_texture", "other_entity", 100, 100)` call creates a new entity in the world. The first argument is the entity's texture id, followed by the entity id and the x position and y position in the world.
 
+`set_entitiy_rotation("other_entity", 90)` sets the rotation of `other_entity` to 90 degrees.
+
 `set_entity_direct_movement("player", true)` forces the player movements keys to apply direct movement instead of velocity-based movement.
 
 `destroy_entity("other_entity")` ensures the entity created in the load function does not exist if this state is unloaded.
@@ -26,6 +28,7 @@ The `register_entity("other_texture", "other_entity", 100, 100)` call creates a 
 ```
 function main_load()
 	register_entity("other_texture", "other_entity", 100, 100)
+	set_entitiy_rotation("other_entity", 90)
 	set_entity_direct_movement("player", true)
 end
 
@@ -56,5 +59,5 @@ One image file `player.png` is required.
 A file `logo.png` is optional, and will be rendered before the `pre_init.lua` file is called and cleared after it has finished.
 
 ## Result
-![image](https://github.com/lindorffs/voidgen-cpp/assets/37172070/0c44d02e-f823-466a-b0f8-afe2ce67b29b)
+![image](https://github.com/lindorffs/voidgen-cpp/assets/37172070/1e9c793e-6d53-463a-af1c-15e42a80fdf9)
 
