@@ -61,3 +61,5 @@ A file `logo.png` is optional, and will be rendered before the `pre_init.lua` fi
 ## Result
 ![image](https://github.com/lindorffs/voidgen-cpp/assets/37172070/1e9c793e-6d53-463a-af1c-15e42a80fdf9)
 
+Pressing `w a s d` will move the player. The view is always centered on the player's position.
+![image](https://github.com/lindorffs/voidgen-cpp/assets/37172070/b51e022a-7962-4938-87c3-6126964826ef)
