@@ -29,7 +29,7 @@ Renders the player using the engine's built-in render function. The player will 
 
 **`render_entities()`**
 
-Renders all existing entities using the engine's built-in render function. The entities will be rendered relative to the player's world `x, y`, and the player's position at the center of the screen. If direct movement is set on the entities, they will render with rotation. If it is not, it will render without rotation.
+Renders all existing entities, except the player, using the engine's built-in render function. The entities will be rendered relative to the player's world `x, y`, and the player's position at the center of the screen. If direct movement is set on the entities, they will render with rotation. If it is not, it will render without rotation.
 # State Machine
 **`register_state(source_lua_file, state_name)`**
 
@@ -50,7 +50,39 @@ Destroys the entity with the id `entity_id.`
 
 **`update_entities()`**
 
-Uses the in-engine update function to apply velocity to the entity's in-world position. _most likely unused_
+Uses the in-engine update function to apply velocity to all entity's, except the player, in-world position. _most likely unused_
+
+**`get_entity_velocity_angle(entity_id)`**
+
+Returns the angular value of the entity with id `entity_id`s velocity vector in degrees (centered at 0,0), or 0.
+
+**`get_entity_velocity(entity_id)`**
+
+Returns the entity with id `entity_id`s velocity vector as two floats.
+
+**`set_entity_position(entity_id, x, y)`**
+
+Sets the entity with id `entity_id`s position to world position `x, y.`
+
+**`get_entity_rotation(entity_id)`**
+
+Returns the entitiy with id `entity_id's` position as degrees.
+
+**`set_entity_direct_movement(entity_id, bool)`**
+
+Sets the entity with entity id `entity_id` to use or not use direct movement. Direct movement is a direct adjustment to the players x, y. Non-direct movement uses velocity, and the player can increase or decrease velocity towards a direction by rotating towards it and thrusting or reversing.
+
+**`entity_force_forward(entity_id, force)`**
+
+Increases the entities velocity towards its current rotation by `force.` This is not mass bassed. There is no mass.
+
+**`entity_set_texture(entity_id, texture_id)`**
+
+Sets the entity with entity id `entity_id`s texture_id to `texture_id.`
+
+**`entity_reset_texture(entity_id)`**
+
+Resets the entity with entity id `entity_id` back to its default texture.
 
 # Keyboard
 **`is_key_pressed(key)`** *should be names `was_key_pressed(key)`*
@@ -60,23 +92,4 @@ Takes *key* [a string such as "W" or "LEFT" or "F1"] and returns if it was press
 **`is_key_down(key)`**
 
 Takes a *key* [a string such as "W" or "LEFT" or "F1"] and returns if it is currently pressed down.
-
-
-		lua_register(this->lua_instance, "is_key_pressed", lua_get_key_pressed);
-		lua_register(this->lua_instance, "is_key_down", lua_get_key_down);
-
-		lua_register(this->lua_instance, "set_far_background", lua_load_background_far);
-		lua_register(this->lua_instance, "render_far_background", lua_render_background_far);
-		lua_register(this->lua_instance, "render_entities", lua_render_entities);
 		
-		//lua_register(this->lua_instance, "set_entity_velocity", lua_entity_set_velocity);
-		lua_register(this->lua_instance, "get_entity_velocity_angle", lua_entity_get_velocity_angle);
-		lua_register(this->lua_instance, "get_entity_velocity", lua_entity_get_velocity);
-		lua_register(this->lua_instance, "set_entity_position", lua_entity_set_position);
-		lua_register(this->lua_instance, "get_entity_position", lua_entity_get_position);
-		lua_register(this->lua_instance, "set_entity_rotation", lua_entity_set_rotation);
-		lua_register(this->lua_instance, "get_entity_rotation", lua_entity_get_rotation);
-		lua_register(this->lua_instance, "set_entity_direct_movement", lua_entity_set_direct_movement);
-		lua_register(this->lua_instance, "entity_force_forward", lua_entity_apply_forward_force);
-		lua_register(this->lua_instance, "entity_set_texture", lua_entity_set_texture);
-		lua_register(this->lua_instance, "entity_reset_texture", lua_entity_reset_texture);
