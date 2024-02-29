@@ -8,11 +8,11 @@ Sets the current windows dimensions to `w, h`
 # Textures
 **`register_texture(texture_id, file_path)`**
 
-Creates a texture with `id=texture_id` from the image at `file_path`
+Creates a texture with a texture id of `texture_id` from the image at `file_path`
 
 **`register_sub_texture(sub_texture_id, origin_texture_id, w, h, x, y)`**
 
-Creates a sub texture from the texture with `texture_id.` The sub_texture_id acts as a standard texture_id and renders from the texture with the origin texture id.
+Creates a sub-texture from the texture with texture id `origin_texture_id.` The `sub_texture_id` acts as a standard texture_id and renders from the texture with the origin texture id at the offset of `x, y`, and a width of `w, h`.
 
 # Rendering
 **`render_text(text, x, y, r, g, b)`**
