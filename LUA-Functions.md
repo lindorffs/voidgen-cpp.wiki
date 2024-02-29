@@ -6,7 +6,7 @@ Returns `(screen_width, screen_height)`
 **`set_screen_dimensions(w, h)`**
 
 Sets the current windows dimensions to `w, h`
-# Textures
+# Textures & Fonts
 **`register_texture(texture_id, file_path)`**
 
 Creates a texture with a texture id of `texture_id` from the image at `file_path`
@@ -15,10 +15,14 @@ Creates a texture with a texture id of `texture_id` from the image at `file_path
 
 Creates a sub-texture from the texture with texture id `origin_texture_id.` The `sub_texture_id` acts as a standard texture_id and renders from the texture with the origin texture id at the offset of `x, y`, and a width of `w, h`.
 
-# Rendering
-**`render_text(text, x, y, r, g, b)`**
+**`register_font(font_id, file_path,  size)`**
 
-Renders the string `text` centered at `x, y` with the color of `r, g, b.`
+Loads a font from `file_path` with a size of `size` and a font id of `font_id.`
+
+# Rendering
+**`render_text(font_id, text, x, y, r, g, b)`**
+
+Renders the string `text` using the font with id `font_id` centered at `x, y` with the color of `r, g, b.`
 
 **`render_direct(texture_id, x, y, w, h, rotation)`**
 
