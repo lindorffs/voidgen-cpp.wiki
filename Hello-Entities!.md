@@ -53,7 +53,6 @@ The `render_player()` call renders the player.
 The `update_player()` call updates the player, handling movement input.
 
 ## Required
-A font file `main_font.ttf` is required in the same directory as the engine executable, even if you are not rendering text.
 One image file `player.png` is required.
 ## Optional
 A file `logo.png` is optional, and will be rendered before the `pre_init.lua` file is called and cleared after it has finished.
