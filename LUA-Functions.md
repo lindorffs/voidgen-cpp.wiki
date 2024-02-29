@@ -30,18 +30,38 @@ Renders the player using the engine's built-in render function. The player will 
 **`render_entities()`**
 
 Renders all existing entities using the engine's built-in render function. The entities will be rendered relative to the player's world `x, y`, and the player's position at the center of the screen. If direct movement is set on the entities, they will render with rotation. If it is not, it will render without rotation.
-
-
-		lua_register(this->lua_instance, "render_player", lua_player_render);
-		lua_register(this->lua_instance, "render_direct", lua_render_direct);
 # State Machine
-		lua_register(this->lua_instance, "register_state", lua_register_lua_gamestate);
-		lua_register(this->lua_instance, "set_state", lua_set_gamestate);
-		lua_register(this->lua_instance, "update_player", lua_player_update);
-		lua_register(this->lua_instance, "register_entity", lua_register_entity);
-		lua_register(this->lua_instance, "update_entities", lua_update_entities);
-		lua_register(this->lua_instance, "destroy_entity", lua_destroy_entity);
+**`register_state(source_lua_file, state_name)`**
+
+Loads the `source_lua_file` and registers a state with `state_name.`
+
+**`set_state(state_name)`**
+
+Sets the current state to `state_name.`
+
+# Entities
+**`register_entity(texture_id, entity_id, x, y)`**
+
+Creates an entity using `texture_id` with an id of `entity_id` at the world position `x, y.`
+
+**`destroy_entity(entity_id)`**
+
+Destroys the entity with the id `entity_id.`
+
+**`update_entities()`**
+
+Uses the in-engine update function to apply velocity to the entity's in-world position. _most likely unused_
+
 # Keyboard
+**`is_key_pressed(key)`** *should be names `was_key_pressed(key)`*
+
+Takes *key* [a string such as "W" or "LEFT" or "F1"] and returns if it was pressed this tick.
+
+**`is_key_down(key)`**
+
+Takes a *key* [a string such as "W" or "LEFT" or "F1"] and returns if it is currently pressed down.
+
+
 		lua_register(this->lua_instance, "is_key_pressed", lua_get_key_pressed);
 		lua_register(this->lua_instance, "is_key_down", lua_get_key_down);
 
