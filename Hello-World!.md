@@ -8,6 +8,7 @@ This file should be used to register states and set global functions and variabl
 
 ```
 print("LUA Initialization Begin")
+register_font("main_font", "main_font.ttf", 32)
 register_state("hello_world.lua", "main")
 
 screen_width, screen_height = get_screen_dimensions()
@@ -39,7 +40,7 @@ function main_unload()
 end
 
 function main_render()
-	render_text("Hello World!", screen_width/2,screen_height/2, 255, 255, 255)
+	render_text("main_font", "Hello World!", screen_width/2,screen_height/2, 255, 255, 255)
 end
 
 function main_update()
