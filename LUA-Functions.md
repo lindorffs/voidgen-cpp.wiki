@@ -1,3 +1,5 @@
+# This page is out of date.
+
 # Display
 **`get_screen_dimensions()`**
 
