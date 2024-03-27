@@ -97,7 +97,7 @@ Sets the entity with entity id `entity_id`s texture_id to `texture_id.`
 
 Resets the entity with entity id `entity_id` back to its default texture.
 
-# Keyboard
+# Keyboard & Mouse
 **`is_key_pressed(key)`** *should be names `was_key_pressed(key)`*
 
 Takes *key* [a string such as "W" or "LEFT" or "F1"] and returns if it was pressed this tick.
@@ -106,3 +106,11 @@ Takes *key* [a string such as "W" or "LEFT" or "F1"] and returns if it was press
 
 Takes a *key* [a string such as "W" or "LEFT" or "F1"] and returns if it is currently pressed down.
 		
+## Undocumented
+
+``
+		lua_register(this->lua_instance, "get_mouse_position", lua_get_mouse_position);
+		lua_register(this->lua_instance, "is_mouse_pressed", lua_get_mouse_pressed);
+		lua_register(this->lua_instance, "was_mouse_pressed", lua_was_mouse_pressed);
+		lua_register(this->lua_instance, "was_mouse_released", lua_was_mouse_released);
+		lua_register(this->lua_instance, "get_mouse_scrolled", lua_get_mouse_wheel);``
