@@ -37,6 +37,9 @@ Renders the player using the engine's built-in render function. The player will 
 **`render_entities()`**
 
 Renders all existing entities, except the player, using the engine's built-in render function. The entities will be rendered relative to the player's world `x, y`, and the player's position at the center of the screen. If direct movement is set on the entities, they will render with rotation. If it is not, it will render without rotation.
+
+**`render_line`**
+**`render_rect`**
 # State Machine
 **`register_state(source_lua_file, state_name)`**
 
